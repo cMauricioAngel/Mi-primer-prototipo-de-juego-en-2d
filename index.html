@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Escape del Mainframe — ISSI Proyecto version final</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ══ CONTENEDOR PRINCIPAL DEL JUEGO ══ -->
+    <div id="gameWrap">
+        
+        <!-- ═══ HUD SUPERIOR: Información del Sistema ═══ -->
+        <div id="hud">
+            <span>Distancia: <span class="sv" id="distEl">0</span>m</span>
+            <span>Fase: <span class="lev" id="phaseEl">1</span>/3</span>
+            <span>💰 <span class="sv" id="coinsEl">0</span></span>
+            <span>Eliminaciones: <span class="sv" id="killsEl">0</span></span>
+            <span id="skHud">🚀 LISTO</span>
+        </div>
+
+        <!-- ═══ CANVAS PRINCIPAL DEL JUEGO ═══ -->
+        <div class="canvas-wrap">
+            <canvas id="gameCanvas" width="900" height="540"></canvas>
+        </div>
+
+        <!-- ═══ OVERLAY DE TRANSICIONES FSM ═══ -->
+        <div id="msgOverlay">
+            <div id="msgTitle">ESCAPE DEL MAINFRAME</div>
+            <div id="msgSub"></div>
+            <button id="msgBtn">INICIAR</button>
+        </div>
+    </div>
+
+    <!-- ═══ CARGA DEL SCRIPT AL FINAL DEL BODY ═══ -->
+    <script src="game.js"></script>
+</body>
+</html>
