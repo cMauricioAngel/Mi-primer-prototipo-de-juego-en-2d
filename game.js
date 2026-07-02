@@ -984,7 +984,7 @@ function updateSkillHud() {
         el.textContent = '🚀 ' + Math.round((1 - player.missileCd / effCd) * 100) + '%';
     } else {
         el.style.color = '#39ff14';
-        el.textContent = '🚀 READY';
+        el.textContent = '🚀 LISTO';
     }
 }
 
